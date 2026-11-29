@@ -10,4 +10,5 @@ export default [
 	ESLINT_CONFIG_NODE,
 	ESLINT_CONFIG_VETOOLS,
 	CONFIG_IGNORES,
+	{ignores: ["vendor/*"]},
 ];
